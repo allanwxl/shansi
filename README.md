@@ -1,11 +1,12 @@
-# 清净山寺 · 在线山寺
+# 角马山寺 · 在线山寺
 
-> 打开网页即可走入一座宁静的 3D 线上山寺——免下载、免注册、支持桌面端与手机浏览器，最多 50 人同线静修。
+> 打开浏览器就能进入的 3D 多人在线山寺——免下载、免注册、完全免费无广告，支持桌面端与手机浏览器，每分线最多 50 人同线静修。
 
-## 在线演示
+## 在线体验（正式环境）
 
-- **演示地址**：[http://nas.jiaomatech.com:18080](http://nas.jiaomatech.com:18080)
-- **说明**：本仓库仅用于项目介绍与在线演示入口展示，不包含项目源码。
+- **正式访问地址**：[https://shansi.jiaomatech.com/](https://shansi.jiaomatech.com/)
+- **玩法说明与常见问题**：[https://shansi.jiaomatech.com/guide/](https://shansi.jiaomatech.com/guide/)
+- **仓库说明**：本仓库仅用于项目介绍与在线入口展示，不包含项目源码。
 
 ![山门广场全景](screenshots/01-gate-courtyard.png)
 
